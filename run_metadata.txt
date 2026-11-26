@@ -1,0 +1,4 @@
+Execution: bash run.sh --demo
+Python: Python 3.13.5
+Unit tests: 7 passed
+Dataset: data/sample_input.json

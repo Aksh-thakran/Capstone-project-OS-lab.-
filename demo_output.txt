@@ -1,0 +1,19 @@
+OS RESOURCE MANAGER — DEMO TRACE
+==========================================
+
+SCHEDULING (average values)
+FCFS           waiting=4.75  turnaround=8.75
+SJF            waiting=4.00  turnaround=8.00
+Round Robin    waiting=5.00  turnaround=9.00
+
+MEMORY ALLOCATION
+First   : R1->B2, R2->B5, R3->B2, R4->FAIL
+Best    : R1->B4, R2->B2, R3->B3, R4->B5
+Worst   : R1->B5, R2->B2, R3->B5, R4->FAIL
+
+BANKER: SAFE P1 -> P3 -> P4 -> P0 -> P2
+
+DISK SCHEDULING
+FCFS    : 640 tracks; order=[98, 183, 37, 122, 14, 124, 65, 67]
+SSTF    : 236 tracks; order=[65, 67, 37, 14, 98, 122, 124, 183]
+SCAN    : 331 tracks; order=[65, 67, 98, 122, 124, 183, 199, 37, 14]

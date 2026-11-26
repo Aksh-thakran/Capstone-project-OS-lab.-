@@ -1,0 +1,405 @@
+{
+  "scheduling": {
+    "FCFS": {
+      "metrics": [
+        {
+          "pid": "P1",
+          "arrival": 0,
+          "burst": 7,
+          "completion": 7,
+          "turnaround": 7,
+          "waiting": 0
+        },
+        {
+          "pid": "P2",
+          "arrival": 2,
+          "burst": 4,
+          "completion": 11,
+          "turnaround": 9,
+          "waiting": 5
+        },
+        {
+          "pid": "P3",
+          "arrival": 4,
+          "burst": 1,
+          "completion": 12,
+          "turnaround": 8,
+          "waiting": 7
+        },
+        {
+          "pid": "P4",
+          "arrival": 5,
+          "burst": 4,
+          "completion": 16,
+          "turnaround": 11,
+          "waiting": 7
+        }
+      ],
+      "summary": {
+        "average_waiting": 4.75,
+        "average_turnaround": 8.75
+      },
+      "timeline": [
+        [
+          "P1",
+          0,
+          7
+        ],
+        [
+          "P2",
+          7,
+          11
+        ],
+        [
+          "P3",
+          11,
+          12
+        ],
+        [
+          "P4",
+          12,
+          16
+        ]
+      ]
+    },
+    "SJF": {
+      "metrics": [
+        {
+          "pid": "P1",
+          "arrival": 0,
+          "burst": 7,
+          "completion": 7,
+          "turnaround": 7,
+          "waiting": 0
+        },
+        {
+          "pid": "P2",
+          "arrival": 2,
+          "burst": 4,
+          "completion": 12,
+          "turnaround": 10,
+          "waiting": 6
+        },
+        {
+          "pid": "P3",
+          "arrival": 4,
+          "burst": 1,
+          "completion": 8,
+          "turnaround": 4,
+          "waiting": 3
+        },
+        {
+          "pid": "P4",
+          "arrival": 5,
+          "burst": 4,
+          "completion": 16,
+          "turnaround": 11,
+          "waiting": 7
+        }
+      ],
+      "summary": {
+        "average_waiting": 4.0,
+        "average_turnaround": 8.0
+      },
+      "timeline": [
+        [
+          "P1",
+          0,
+          7
+        ],
+        [
+          "P3",
+          7,
+          8
+        ],
+        [
+          "P2",
+          8,
+          12
+        ],
+        [
+          "P4",
+          12,
+          16
+        ]
+      ]
+    },
+    "Round Robin": {
+      "metrics": [
+        {
+          "pid": "P1",
+          "arrival": 0,
+          "burst": 7,
+          "completion": 16,
+          "turnaround": 16,
+          "waiting": 9
+        },
+        {
+          "pid": "P2",
+          "arrival": 2,
+          "burst": 4,
+          "completion": 9,
+          "turnaround": 7,
+          "waiting": 3
+        },
+        {
+          "pid": "P3",
+          "arrival": 4,
+          "burst": 1,
+          "completion": 7,
+          "turnaround": 3,
+          "waiting": 2
+        },
+        {
+          "pid": "P4",
+          "arrival": 5,
+          "burst": 4,
+          "completion": 15,
+          "turnaround": 10,
+          "waiting": 6
+        }
+      ],
+      "summary": {
+        "average_waiting": 5.0,
+        "average_turnaround": 9.0
+      },
+      "timeline": [
+        [
+          "P1",
+          0,
+          2
+        ],
+        [
+          "P2",
+          2,
+          4
+        ],
+        [
+          "P1",
+          4,
+          6
+        ],
+        [
+          "P3",
+          6,
+          7
+        ],
+        [
+          "P2",
+          7,
+          9
+        ],
+        [
+          "P4",
+          9,
+          11
+        ],
+        [
+          "P1",
+          11,
+          13
+        ],
+        [
+          "P4",
+          13,
+          15
+        ],
+        [
+          "P1",
+          15,
+          16
+        ]
+      ]
+    }
+  },
+  "memory": {
+    "first": [
+      {
+        "request": 1,
+        "size": 212,
+        "block": 2,
+        "waste": 288
+      },
+      {
+        "request": 2,
+        "size": 417,
+        "block": 5,
+        "waste": 183
+      },
+      {
+        "request": 3,
+        "size": 112,
+        "block": 2,
+        "waste": 176
+      },
+      {
+        "request": 4,
+        "size": 426,
+        "block": null,
+        "waste": null
+      }
+    ],
+    "best": [
+      {
+        "request": 1,
+        "size": 212,
+        "block": 4,
+        "waste": 88
+      },
+      {
+        "request": 2,
+        "size": 417,
+        "block": 2,
+        "waste": 83
+      },
+      {
+        "request": 3,
+        "size": 112,
+        "block": 3,
+        "waste": 88
+      },
+      {
+        "request": 4,
+        "size": 426,
+        "block": 5,
+        "waste": 174
+      }
+    ],
+    "worst": [
+      {
+        "request": 1,
+        "size": 212,
+        "block": 5,
+        "waste": 388
+      },
+      {
+        "request": 2,
+        "size": 417,
+        "block": 2,
+        "waste": 83
+      },
+      {
+        "request": 3,
+        "size": 112,
+        "block": 5,
+        "waste": 276
+      },
+      {
+        "request": 4,
+        "size": 426,
+        "block": null,
+        "waste": null
+      }
+    ]
+  },
+  "banker": {
+    "safe": true,
+    "sequence": [
+      "P1",
+      "P3",
+      "P4",
+      "P0",
+      "P2"
+    ],
+    "need": [
+      [
+        7,
+        4,
+        3
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        4,
+        3,
+        1
+      ]
+    ]
+  },
+  "disk": {
+    "FCFS": {
+      "order": [
+        98,
+        183,
+        37,
+        122,
+        14,
+        124,
+        65,
+        67
+      ],
+      "moves": [
+        45,
+        85,
+        146,
+        85,
+        108,
+        110,
+        59,
+        2
+      ],
+      "total_head_movement": 640
+    },
+    "SSTF": {
+      "order": [
+        65,
+        67,
+        37,
+        14,
+        98,
+        122,
+        124,
+        183
+      ],
+      "moves": [
+        12,
+        2,
+        30,
+        23,
+        84,
+        24,
+        2,
+        59
+      ],
+      "total_head_movement": 236
+    },
+    "SCAN": {
+      "order": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        199,
+        37,
+        14
+      ],
+      "moves": [
+        12,
+        2,
+        31,
+        24,
+        2,
+        59,
+        16,
+        162,
+        23
+      ],
+      "total_head_movement": 331
+    }
+  }
+}
